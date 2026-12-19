@@ -1,0 +1,10 @@
+build-logs/
+verify/
+build-state.json
+build-state.lock
+approved-proposal.json
+notification-draft.eml
+notification-sent.json
+notification-history/
+mail-events/
+release-approved.json

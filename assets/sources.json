@@ -1,0 +1,66 @@
+{
+  "david": {
+    "title": "File:'David' by Michelangelo Fir JBU002.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%27David%27_by_Michelangelo_Fir_JBU002.jpg",
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/%27David%27_by_Michelangelo_Fir_JBU002.jpg/1280px-%27David%27_by_Michelangelo_Fir_JBU002.jpg",
+    "metadata": {
+      "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:J%C3%B6rg_Bittner_Unna\" title=\"User:Jörg Bittner Unna\">Jörg Bittner Unna</a>",
+      "LicenseShortName": "CC BY 3.0",
+      "UsageTerms": "Creative Commons Attribution 3.0",
+      "AttributionRequired": "true",
+      "LicenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    }
+  },
+  "victory": {
+    "title": "File:Nike of Samothrace, Paris, Louvre.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nike_of_Samothrace,_Paris,_Louvre.jpg",
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Nike_of_Samothrace%2C_Paris%2C_Louvre.jpg/1280px-Nike_of_Samothrace%2C_Paris%2C_Louvre.jpg",
+    "metadata": {
+      "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "Artist": "<bdi>Wilfredo Rodríguez (Wilfredor)</bdi>",
+      "LicenseShortName": "CC0",
+      "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+      "AttributionRequired": "false",
+      "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+  },
+  "venus": {
+    "title": "File:Venus de Milo Louvre Ma399 n4.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Venus_de_Milo_Louvre_Ma399_n4.jpg",
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Venus_de_Milo_Louvre_Ma399_n4.jpg/1280px-Venus_de_Milo_Louvre_Ma399_n4.jpg",
+    "metadata": {
+      "Artist": "<div class=\"fn value\">\nUnknown artist<span style=\"display: none;\">Unknown artist</span></div>",
+      "Credit": "<a href=\"//commons.wikimedia.org/wiki/User:Jastrow\" title=\"User:Jastrow\">Jastrow</a> (2007)",
+      "LicenseShortName": "Public domain",
+      "UsageTerms": "Public domain",
+      "AttributionRequired": "false"
+    }
+  },
+  "moses": {
+    "title": "File:'Moses' by Michelangelo JBU030.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%27Moses%27_by_Michelangelo_JBU030.jpg",
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/%27Moses%27_by_Michelangelo_JBU030.jpg/1280px-%27Moses%27_by_Michelangelo_JBU030.jpg",
+    "metadata": {
+      "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:J%C3%B6rg_Bittner_Unna\" title=\"User:Jörg Bittner Unna\">Jörg Bittner Unna</a>",
+      "LicenseShortName": "CC BY 3.0",
+      "UsageTerms": "Creative Commons Attribution 3.0",
+      "AttributionRequired": "true",
+      "LicenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    }
+  },
+  "laocoon": {
+    "title": "File:Laocoön and his sons group.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Laoco%C3%B6n_and_his_sons_group.jpg",
+    "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Laoco%C3%B6n_and_his_sons_group.jpg/1280px-Laoco%C3%B6n_and_his_sons_group.jpg",
+    "metadata": {
+      "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "Artist": "<bdi>Wilfredo Rodríguez (Wilfredor)</bdi>",
+      "LicenseShortName": "CC0",
+      "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+      "AttributionRequired": "false",
+      "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+  }
+}

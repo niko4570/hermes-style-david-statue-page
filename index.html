@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A study of Michelangelo’s David and the enduring language of classical sculpture.">
+<title>FORM / David — The Art of Being Human</title>
+<style>
+:root {
+  color-scheme: dark;
+  --navy: #19182f;
+  --blue: #0000f2;
+  --accent: #8585f9;
+  --white: #f2f2f2;
+  --line: #454568;
+  --heading: "Oswald", "Nimbus Sans Narrow", "Roboto Condensed", "Arial Narrow", sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--navy); color: var(--white); font-family: Arial, sans-serif; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+.container { width: min(1320px, calc(100% - 96px)); margin-inline: auto; }
+.site-header { border-bottom: 1px solid var(--line); }
+.header-inner { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.wordmark { font: 800 30px/1 var(--heading); letter-spacing: -1px; }
+.wordmark span { color: var(--accent); }
+nav { display: flex; gap: 32px; align-items: center; }
+nav a, .label, .button, .figure-index, .card-meta { font-family: var(--heading); font-stretch: condensed; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; }
+nav a { font-size: 14px; }
+nav a:hover { color: var(--accent); }
+.button { display: inline-flex; align-items: center; justify-content: space-between; gap: 32px; min-height: 48px; padding: 14px 20px; background: var(--blue); color: var(--white); font-size: 15px; border: 1px solid var(--blue); }
+.button:hover { background: var(--accent); border-color: var(--accent); color: var(--navy); }
+.hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--line); }
+.hero-inner { min-height: 690px; display: grid; grid-template-columns: 48% 52%; align-items: center; }
+.hero-copy { position: relative; z-index: 2; padding: 72px 0; }
+.label { display: inline-flex; gap: 10px; align-items: center; color: var(--accent); font-size: 13px; }
+.label::before { content: ""; width: 24px; height: 1px; background: currentColor; }
+h1, h2, h3 { font-family: var(--heading); font-stretch: condensed; font-weight: 800; text-transform: uppercase; margin: 0; }
+h1 { font-size: clamp(100px, 13vw, 192px); letter-spacing: -.045em; line-height: .76; margin: 28px 0 16px; }
+.hero-subtitle { font-family: var(--heading); font-weight: 700; font-size: clamp(29px, 4vw, 56px); text-transform: uppercase; letter-spacing: -.025em; line-height: 1; margin: 0 0 28px; color: var(--accent); }
+.hero-copy p:not(.hero-subtitle), .study-intro p { max-width: 390px; color: #c2c1d2; font-size: 17px; line-height: 1.65; margin: 0 0 28px; }
+.hero-art { position: relative; align-self: stretch; min-height: 600px; isolation: isolate; display: grid; place-items: center; overflow: hidden; }
+.hero-art::before { content: ""; position: absolute; z-index: -1; inset: 2%; background: repeating-conic-gradient(from 0deg at 50% 41%, #8585f955 0deg .18deg, transparent .18deg 5deg); mask-image: radial-gradient(ellipse at 50% 42%, #000 12%, transparent 72%); }
+.hero-art::after { content: ""; position: absolute; inset: 9% 8%; border: 1px solid #8585f944; border-radius: 48% 48% 0 0; z-index: -1; }
+.etching { position: relative; isolation: isolate; overflow: hidden; background: #8585f9; }
+.etching img { display: block; width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.45) brightness(.88); mix-blend-mode: multiply; }
+.etching::after { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(116deg, transparent 0 3px, #19182f70 3px 4px, transparent 4px 7px); mix-blend-mode: multiply; pointer-events: none; }
+.hero-image { position: absolute; inset: 3% 5% 0; background: var(--accent); mask-image: radial-gradient(ellipse 48% 57% at 51% 45%, #000 60%, transparent 100%); }
+.hero-image img { object-position: 50% 20%; }
+.figure-index { position: absolute; bottom: 24px; right: 0; color: var(--accent); font-size: 12px; display: flex; gap: 12px; align-items: center; }
+.figure-index::before { content: ""; width: 38px; height: 1px; background: currentColor; }
+.section { padding: 86px 0; }
+.study { border-bottom: 1px solid var(--line); }
+.study-intro { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: end; margin: 18px 0 42px; }
+h2 { font-size: clamp(52px, 7vw, 96px); letter-spacing: -.025em; line-height: .9; }
+.study-intro p { margin: 0; justify-self: end; }
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.card { border: 1px solid var(--line); display: grid; grid-template-columns: 46% 54%; min-height: 330px; }
+.card .etching { min-height: 260px; }
+.card .etching img { object-position: center 35%; }
+.card-copy { padding: 26px; display: flex; flex-direction: column; justify-content: end; }
+.card-meta { color: var(--accent); font-size: 12px; margin-bottom: auto; }
+h3 { font-size: clamp(28px, 3vw, 46px); line-height: .98; margin: 30px 0 12px; }
+.card p, footer p { color: #c2c1d2; font-size: 14px; line-height: 1.6; margin: 0; }
+.quote { border-bottom: 1px solid var(--line); background: repeating-linear-gradient(135deg, transparent 0 15px, #8585f90b 15px 16px); }
+.quote-inner { display: grid; grid-template-columns: 1fr 2fr; gap: 48px; align-items: center; }
+.quote h2 { max-width: 760px; }
+footer { padding: 36px 0; }
+.footer-inner { display: flex; justify-content: space-between; align-items: start; gap: 36px; }
+footer p { max-width: 790px; }
+footer a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 900px) {
+  .container { width: calc(100% - 48px); }
+  .hero-inner { min-height: 600px; }
+  .hero-art { min-height: 530px; }
+  .card { grid-template-columns: 1fr; }
+  .card .etching { height: 320px; }
+}
+@media (max-width: 620px) {
+  .container { width: calc(100% - 36px); }
+  .header-inner { min-height: 65px; gap: 10px; }
+  .wordmark { font-size: 24px; }
+  nav { gap: 14px; }
+  nav a { font-size: 12px; letter-spacing: .7px; }
+  .header-button { display: none; }
+  .hero-inner { display: flex; flex-direction: column; align-items: stretch; min-height: 0; }
+  .hero-copy { padding: 50px 0 0; }
+  h1 { font-size: clamp(95px, 27vw, 150px); margin-top: 23px; }
+  .hero-subtitle { font-size: 35px; margin-bottom: 18px; }
+  .hero-copy p:not(.hero-subtitle) { font-size: 15px; margin-bottom: 21px; }
+  .hero-art { min-height: 390px; margin: 0 -10px; }
+  .hero-image { inset: 2% 0 0; }
+  .figure-index { right: 8px; bottom: 15px; }
+  .section { padding: 54px 0; }
+  .study-intro, .quote-inner { grid-template-columns: 1fr; gap: 20px; }
+  .study-intro { margin-bottom: 26px; }
+  .study-intro p { justify-self: start; font-size: 15px; }
+  .cards { grid-template-columns: 1fr; gap: 18px; }
+  .card { grid-template-columns: 43% 57%; min-height: 245px; }
+  .card .etching { min-height: 245px; height: auto; }
+  .card-copy { padding: 16px; }
+  h3 { font-size: 29px; }
+  .card p { font-size: 13px; }
+  .footer-inner { flex-direction: column; gap: 18px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+<link rel="stylesheet" href="styles.css">
+<script src="main.js" defer></script>
+</head>
+<body>
+<div class="announcement"><span>FORM / A DIGITAL SCULPTURE STUDY</span><a href="#studies">Explore five works ↗</a></div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="wordmark" href="#top" aria-label="Form home">FORM<span>/</span></a>
+    <button class="menu-toggle" aria-controls="main-nav" aria-expanded="false">Menu <span aria-hidden="true">＋</span></button>
+    <nav id="main-nav" aria-label="Main navigation"><a href="#david">David</a><a href="#features">Form</a><a href="#studies">Collection</a><a href="#materials">Materials</a><a href="#timeline">Timeline</a><a href="#faq">FAQ</a></nav>
+    <a class="button header-button" href="#studies">Explore the collection <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="top">
+  <section class="hero" id="david">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <span class="label">Michelangelo · Florence · 1501—1504</span>
+        <h1>David.</h1>
+        <p class="hero-subtitle">The art of being human.</p>
+        <p>A moment of stillness before action. In one block of marble, Michelangelo gave weight to courage, doubt and the extraordinary possibility of the human form.</p>
+        <a class="button" href="#studies">Discover the forms <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art">
+        <div class="etching hero-image"><img src="assets/david.jpg" alt="Michelangelo’s marble statue of David in Florence, rendered in blue halftone lines"></div>
+        <span class="figure-index">Michelangelo / Marble</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ruled" id="features">
+    <div class="container"><span class="label">The language of sculpture</span><div class="study-intro"><h2>Six principles<br>of form.</h2><p>Look closer at the decisions that transform a block of stone into a living presence.</p></div><div class="feature-grid"><article class="feature-card"><div class="feature-top"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="15"/><path d="M24 5v38M5 24h38M12 34l24-20"/></svg><span class="card-meta">01</span></div><h3>Balance</h3><p>Weight shifts through the body, giving still stone a sense of poise.</p></article><article class="feature-card"><div class="feature-top"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5v38M12 8c-8 12-8 20 3 32M36 8c8 12 8 20-3 32M12 16h24M10 25h28M15 34h18"/></svg><span class="card-meta">02</span></div><h3>Anatomy</h3><p>Muscle, bone and tendon reveal the structure beneath the surface.</p></article><article class="feature-card"><div class="feature-top"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 39L19 23 30 29 41 7M30 7h11v11"/><circle cx="19" cy="23" r="4"/></svg><span class="card-meta">03</span></div><h3>Gesture</h3><p>A turn of the head or hand can imply an entire narrative.</p></article><article class="feature-card"><div class="feature-top"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="13"/><path d="M24 2v8M24 38v8M2 24h8M38 24h8M8 8l6 6M34 34l6 6M40 8l-6 6M14 34l-6 6"/></svg><span class="card-meta">04</span></div><h3>Light</h3><p>Carved planes catch light and create a language of shadow.</p></article><article class="feature-card"><div class="feature-top"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 13l8-8M5 24L24 5M5 35L35 5M8 43L43 8M19 43l24-24M30 43l13-13"/></svg><span class="card-meta">05</span></div><h3>Texture</h3><p>Chisel marks and polished surfaces preserve traces of making.</p></article><article class="feature-card"><div class="feature-top"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 42h32M12 42V6h24v36M12 15h8M12 24h5M12 33h8M28 10v28"/></svg><span class="card-meta">06</span></div><h3>Scale</h3><p>Monumental proportions transform how the figure meets the viewer.</p></article></div></div>
+  </section>
+  <section class="section study" id="studies">
+    <div class="container"><span class="label">The classical collection</span><div class="study-intro"><h2>Stone has<br>a language.</h2><p>Five works across centuries, each revealing a different expression of the human figure.</p></div><div class="gallery-grid"><article class="gallery-card"><button class="gallery-open" type="button"><div class="etching"><img src="assets/david.jpg" alt="David sculpture"></div><div class="gallery-caption"><span class="card-meta">1501–1504 · Florence</span><h3>David</h3><p>The alert stance captures the instant before action.</p><span class="gallery-link">View work ↗</span></div></button></article><article class="gallery-card"><button class="gallery-open" type="button"><div class="etching"><img src="assets/venus.jpg" alt="Venus de Milo sculpture"></div><div class="gallery-caption"><span class="card-meta">Hellenistic · Louvre</span><h3>Venus de Milo</h3><p>A subtle turn gives the marble an effortless rhythm.</p><span class="gallery-link">View work ↗</span></div></button></article><article class="gallery-card"><button class="gallery-open" type="button"><div class="etching"><img src="assets/victory.jpg" alt="Winged Victory sculpture"></div><div class="gallery-caption"><span class="card-meta">Hellenistic · Louvre</span><h3>Winged Victory</h3><p>Wind and wings capture the force of arrival.</p><span class="gallery-link">View work ↗</span></div></button></article><article class="gallery-card"><button class="gallery-open" type="button"><div class="etching"><img src="assets/moses.jpg" alt="Moses sculpture"></div><div class="gallery-caption"><span class="card-meta">Renaissance · Rome</span><h3>Moses</h3><p>A seated figure charged with restrained energy.</p><span class="gallery-link">View work ↗</span></div></button></article><article class="gallery-card"><button class="gallery-open" type="button"><div class="etching"><img src="assets/laocoon.jpg" alt="Laocoön and His Sons sculpture"></div><div class="gallery-caption"><span class="card-meta">Antiquity · Vatican</span><h3>Laocoön and His Sons</h3><p>Interwoven figures embody struggle and collective motion.</p><span class="gallery-link">View work ↗</span></div></button></article></div></div>
+  </section>
+  <section class="section ruled" id="materials">
+    <div class="container"><span class="label">Surface studies</span><div class="study-intro"><h2>One form.<br>Three surfaces.</h2><p>Explore how tone and contrast affect the perception of sculpture.</p></div>
+    <div class="material-layout"><div class="material-controls"><div role="tablist" aria-label="Surface treatment" class="material-tabs"><button role="tab" id="tab-marble" aria-controls="material-panel" aria-selected="true" data-material="marble">Marble</button><button role="tab" id="tab-plaster" aria-controls="material-panel" aria-selected="false" tabindex="-1" data-material="plaster">Plaster</button><button role="tab" id="tab-bronze" aria-controls="material-panel" aria-selected="false" tabindex="-1" data-material="bronze">Bronze</button></div><div id="material-panel" role="tabpanel" aria-labelledby="tab-marble" tabindex="0"><h3 id="material-title">Marble</h3><p id="material-description">Cool highlights and deep blue shadows emphasize the polished planes of carved stone.</p><p class="material-note">A digital surface study using the same photograph.</p></div></div><div class="etching material-image" data-material="marble"><img src="assets/david.jpg" alt="David sculpture surface study"></div></div></div>
+  </section>
+  <section class="section ruled" id="timeline">
+    <div class="container"><span class="label">A history of making</span><div class="study-intro"><h2>From antiquity<br>to the atelier.</h2><p>Techniques and ideas travel across generations of artists.</p></div>
+    <ol class="timeline"><li><time>5th century BCE</time><h3>Classical balance</h3><p>Greek sculptors explore proportion and weight.</p></li><li><time>Hellenistic era</time><h3>Movement</h3><p>Dynamic poses and dramatic folds expand the expressive range.</p></li><li><time>Roman era</time><h3>Marble copies</h3><p>Copies preserve and reinterpret earlier sculptural models.</p></li><li><time>1501–1504</time><h3>David</h3><p>Michelangelo carves a monumental figure from a single block.</p></li><li><time>18th–19th centuries</time><h3>Plaster casts</h3><p>Cast collections bring sculptural forms into academies and studios.</p></li></ol></div>
+  </section>
+  <section class="section ruled" id="faq"><div class="container faq-layout"><div><span class="label">Questions</span><h2>Look<br>closer.</h2></div><div class="faq-list">
+    <details><summary>What is this collection about?</summary><p>A visual exploration of the human figure through classical and Renaissance sculpture.</p></details>
+    <details><summary>Why does David appear blue?</summary><p>The photographs use monochrome tinting, contrast and fine hatching to evoke printed engravings.</p></details>
+    <details><summary>Can I see the original photographs?</summary><p>Open any collection entry to view its local photograph, or follow the source links in the footer.</p></details>
+    <details><summary>Are the material samples photographs of different sculptures?</summary><p>The tabs apply digital filters to the same David photograph to demonstrate surface treatments.</p></details>
+    <details><summary>Where are the image credits?</summary><p>All five photographers and their license information appear in the credits below.</p></details>
+    <details><summary>Can this study be viewed offline?</summary><p>Yes. The page, scripts, styles and photographs are stored locally.</p></details>
+  </div></div></section>
+  <section class="section quote cta" id="cta"><div class="container quote-inner"><div><span class="label">A study in permanence</span><a class="button" href="#studies">Explore the collection <span aria-hidden="true">↗</span></a></div><h2>Time passes.<br>Form remains.</h2></div></section>
+  <dialog id="gallery-dialog" aria-labelledby="dialog-title"><div class="dialog-content"><button class="dialog-close" aria-label="Close artwork">Close ×</button><img id="dialog-image" src="assets/david.jpg" alt="David sculpture"><div><h2 id="dialog-title">David</h2><p id="dialog-description"></p></div></div></dialog>
+</main>
+<footer id="credits">
+  <div class="container footer-inner">
+    <a class="wordmark" href="#top">FORM<span>/</span></a>
+    <div class="footer-links"><h3>Explore</h3><a href="#features">Principles</a><a href="#studies">Collection</a><a href="#materials">Surfaces</a><a href="#timeline">Timeline</a></div><div class="footer-links"><h3>About</h3><a href="#faq">Questions</a><a href="#david">Back to David ↑</a></div><div class="footer-credits"><h3>Image credits</h3><p>Photography via Wikimedia Commons. <a href="https://commons.wikimedia.org/wiki/File:%27David%27_by_Michelangelo_Fir_JBU002.jpg">David — Jörg Bittner Unna</a> (<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>); <a href="https://commons.wikimedia.org/wiki/File:Venus_de_Milo_Louvre_Ma399_n4.jpg">Venus de Milo — Jastrow</a> (public domain); <a href="https://commons.wikimedia.org/wiki/File:Nike_of_Samothrace,_Paris,_Louvre.jpg">Nike — Wilfredo Rodríguez</a> (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>). <a href="https://commons.wikimedia.org/wiki/File:%27Moses%27_by_Michelangelo_JBU030.jpg">Moses — Jörg Bittner Unna</a> (<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>); <a href="https://commons.wikimedia.org/wiki/File:Laoco%C3%B6n_and_his_sons_group.jpg">Laocoön — Wilfredo Rodríguez</a> (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>). Photographs visually adapted with CSS monochrome tint, cropping and hatching.</p></div>
+  </div>
+</footer>
+</body>
+</html>
